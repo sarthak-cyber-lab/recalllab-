@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RecallLab — Smart Study &amp; Quiz Generator</title>
+  <meta
+    name="description"
+    content="Turn raw lecture notes and study material into concise summaries, interactive flip flashcards, and multiple-choice practice quizzes using RecallLab."
+  />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://YOUR-PROJECT-NAME.vercel.app/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="RecallLab — Smart Study &amp; Quiz Generator" />
+  <meta
+    property="og:description"
+    content="Convert study notes into summaries, flip flashcards, and interactive MCQs in seconds."
+  />
+  <meta property="og:url" content="https://YOUR-PROJECT-NAME.vercel.app/" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>RecallLab <span class="badge">Live Web App</span></h1>
+      <p>Turn raw study notes into structured summaries, flashcards, and interactive MCQs.</p>
+    </header>
+
+    <div class="toolbar">
+      <button type="button" id="loadSampleBtn" class="secondary-btn">Load Sample Notes</button>
+      <button type="button" id="clearHistoryBtn" class="secondary-btn">Clear Saved History</button>
+    </div>
+
+    <div class="card">
+      <label for="notesInput">Paste Lecture Notes or Study Material</label>
+      <textarea id="notesInput" rows="8" placeholder="Paste messy notes, definitions, or textbook paragraphs here..."></textarea>
+    </div>
+
+    <button id="generateBtn" class="primary-btn">Generate Study Pack</button>
+    <p id="statusMsg" class="status"></p>
+
+    <section id="outputSection" class="hidden">
+      <div class="card">
+        <h2>Key Summary</h2>
+        <ul id="summaryList"></ul>
+      </div>
+
+      <div class="card">
+        <h2>Flashcards (Click a card to flip)</h2>
+        <div id="flashcardsGrid" class="cards-grid"></div>
+      </div>
+
+      <div class="card">
+        <h2>Practice MCQs</h2>
+        <div id="mcqContainer"></div>
+      </div>
+    </section>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
